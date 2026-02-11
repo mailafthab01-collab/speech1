@@ -1,0 +1,23 @@
+/* src/styles/root.css */
+
+:root {
+  --bg: #ffffff;
+  --fg: #0f172a;
+  --card: #f8fafc;
+  --border: #e5e7eb;
+
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --accent: #22d3ee;
+}
+
+.dark {
+  --bg: #020617;
+  --fg: #e5e7eb;
+  --card: #020617;
+  --border: #1e293b;
+
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+  --accent: #38bdf8;
+}

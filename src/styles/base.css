@@ -1,0 +1,10 @@
+/* src/styles/base.css */
+
+html {
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+}
